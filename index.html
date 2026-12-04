@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COS 107 HTML Learning Journey</title>
+</head>
+
+<body id="top">
+
+    <header>
+        <h1>COS 107 HTML Learning Journey</h1>
+        <p>Welcome to our journey of learning HTML and web development.</p>
+
+        <h3>Course Information</h3>
+        <p>Department: Software Engineering</p>
+        <p>Department Group: Group D</p>
+        <p>Course: COS 107</p>
+        <p>Course Group: 3</p>
+
+        <h3>COS 107 Group 3 Members</h3>
+        <table border="1">
+            <tr>
+                <th>S/N</th>
+                <th>Name</th>
+                <th>Matric Number</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Ojiaku David Ikenna</td>
+                <td>26/0241</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ohakim Chinagozim Daniel</td>
+                <td>26/0115</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Ojumoola Ibukunoluwa</td>
+                <td>26/0721</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Ojo Joshua Oluwadarasimi</td>
+                <td>26/0325</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Okechukwu Onyedikachi Michael</td>
+                <td>26/0757</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Ohue-Eromonsele Anita</td>
+                <td>26/1053</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Onochie Ebubechukwu Emmanuel</td>
+                <td>26/0101</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>Ogunrinde Enoch Oluwadarasimi</td>
+                <td>26/0600</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>Ojulari Olatunbosun Abdullahi</td>
+                <td>26/1120</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Ojiekwe-Agodi Uzochukwu</td>
+                <td>26/2406</td>
+            </tr>
+        </table>
+    </header>
+
+    <hr>
+
+    <nav>
+        <h3>Navigation</h3>
+        <a href="#about">About</a> |
+        <a href="#lists">Lists</a> |
+        <a href="#forms">Forms</a> |
+        <a href="#images">Images</a> |
+        <a href="#audio">Audio</a> |
+        <a href="#video">Video</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="about">
+            <h2>About My Learning Experience</h2>
+            <p>
+                Learning HTML has been an interesting experience.
+                We have learned how to create webpages using headings,
+                paragraphs, links, images, audio and video.
+                This project shows some of the HTML elements we have learned.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="lists">
+            <h2>1. HTML Lists</h2>
+            <p>Ordered lists use numbers, while unordered lists use bullets.</p>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Learn HTML</li>
+                <li>Practise coding</li>
+                <li>Create a website</li>
+            </ol>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>Laptop</li>
+                <li>Notebook</li>
+                <li>Internet</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>2. Internal Linking</h2>
+            <p>Internal links help users move to another part of a webpage.</p>
+
+            <a href="#about">Go to About Section</a>
+        </section>
+
+        <hr>
+
+        <section id="forms">
+            <h2>3. HTML Forms</h2>
+            <p>Forms are used to collect information from users.</p>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"><br><br>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date"><br><br>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>4. Text Area</h2>
+            <p>A textarea allows users to enter longer messages.</p>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="30"
+            placeholder="Write your message here"></textarea>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>5. Drop-down List</h2>
+            <p>A drop-down list allows users to select an option.</p>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department">
+                <option>Software Engineering</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+            </select>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>6. HTML Tables</h2>
+            <p>Tables arrange information in rows and columns.</p>
+
+            <table border="1">
+                <tr>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Level</th>
+                </tr>
+
+                <tr>
+                    <td>David</td>
+                    <td>Software Engineering</td>
+                    <td>100</td>
+                </tr>
+
+                <tr>
+                    <td>John</td>
+                    <td>Computer Science</td>
+                    <td>100</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>7. Semantic Tags</h2>
+            <p>Semantic tags describe the different parts of a webpage.</p>
+
+            <header>
+                <h3>Our Website Header</h3>
+            </header>
+
+            <nav>
+                <a href="#about">About</a>
+            </nav>
+
+            <article>
+                <p>This is our main website content.</p>
+            </article>
+
+            <footer>
+                <p>This is the website footer.</p>
+            </footer>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>8. HTML Entities and Copyright</h2>
+            <p>HTML entities display special characters.</p>
+
+            <p>Less than: &lt;</p>
+            <p>Greater than: &gt;</p>
+            <p>Ampersand: &amp;</p>
+            <p>Copyright: &copy;</p>
+        </section>
+
+        <hr>
+
+        <section id="images">
+            <h2>Our Images</h2>
+            <p>These are four images displayed using the HTML image tag.</p>
+
+            <img src="Images/photo1.jpg" width="150" height="150" alt="Image 1">
+
+            <img src="Images/photo2.jpg" width="150" height="150" alt="Image 2">
+
+            <img src="Images/photo3.jpg" width="150" height="150" alt="Image 3">
+
+            <img src="Images/photo4.jpg" width="150" height="150" alt="Image 4">
+        </section>
+
+        <hr>
+
+        <section id="audio">
+            <h2>Our Audio</h2>
+            <p>Listen to our audio below.</p>
+
+            <audio controls>
+                <source src="audio/audio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <hr>
+
+        <section id="video">
+            <h2>Our Video</h2>
+            <p>Watch our video below.</p>
+
+            <video width="400" controls>
+                <source src="video/video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <h3>Conclusion</h3>
+        <p>
+            This project has helped us practise basic HTML.
+            We look forward to learning more about web development
+            and improving our programming skills.
+        </p>
+
+        <p>&copy; 2026 COS 107 Group 3. All rights reserved.</p>
+        <p>COS 107 HTML Assignment</p>
+
+        <a href="#top">Back to Top</a>
+    </footer>
+
+</body>
+</html>
